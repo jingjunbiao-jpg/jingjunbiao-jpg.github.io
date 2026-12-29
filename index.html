@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="跃小灵每日资讯：每日更新跃小灵最新动态、相关报道与银发科技行业前沿资讯，右侧 100 字内容速览，支持阅读记录与删除。">
+  <meta name="theme-color" content="#f6efe0" id="metaTheme">
+  <title>跃小灵每日资讯 · 每天 5 分钟，读懂跃小灵与银发科技</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Ma+Shan+Zheng&family=Space+Grotesk:wght@500;600;700&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/theme-tech.css">
+  <script>
+    /* 首屏前恢复风格偏好，避免闪一下默认手绘风 */
+    (function () {
+      try {
+        if (localStorage.getItem('ylz-theme-v1') === 'tech') document.documentElement.setAttribute('data-theme', 'tech');
+      } catch (e) { /* localStorage 不可用时保持默认手绘风 */ }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#feed">跳到资讯内容</a>
+
+  <!-- ===== 手绘风背景：纸张、水彩晕染与涂鸦（科技风下由样式表切换为冷调网格） ===== -->
+  <div class="bg-art" aria-hidden="true">
+    <svg class="bg-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <filter id="bgBlob" x="-25%" y="-25%" width="150%" height="150%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.012 0.018" numOctaves="2" seed="8" result="t"/>
+          <feDisplacementMap in="SourceGraphic" in2="t" scale="46" xChannelSelector="R" yChannelSelector="G"/>
+          <feGaussianBlur stdDeviation="2"/>
+        </filter>
+        <filter id="bgPencil" x="-10%" y="-10%" width="120%" height="120%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="1" seed="3" result="n"/>
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+        <pattern id="bgDots" width="28" height="28" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1.25" fill="#24312c" opacity=".14"/>
+        </pattern>
+      </defs>
+
+      <rect width="1440" height="900" fill="#f5eedd"/>
+      <rect width="1440" height="900" fill="url(#bgDots)"/>
+
+      <!-- 水彩晕染 -->
+      <g filter="url(#bgBlob)" opacity=".62">
+        <path d="M1100 -20 C1250 -60 1470 20 1490 200 C1500 330 1350 400 1210 340 C1100 292 1020 120 1100 -20Z" fill="#ffd3b8"/>
+        <path d="M-80 470 C30 390 210 450 250 610 C280 740 180 860 30 850 C-80 842 -130 590 -80 470Z" fill="#bfe5dc"/>
+        <path d="M420 790 C560 720 780 770 830 880 L830 960 L380 960Z" fill="#ffe2a6"/>
+        <path d="M1130 610 C1250 540 1430 590 1470 720 C1500 830 1370 920 1220 890 C1110 870 1070 680 1130 610Z" fill="#f8c8c0"/>
+        <path d="M560 -70 C680 -100 860 -40 860 36 C862 110 760 132 676 102 C600 76 500 10 560 -70Z" fill="#ded7fb" opacity=".75"/>
+      </g>
+
+      <!-- 手绘涂鸦 -->
+      <g fill="none" stroke="#24312c" stroke-linecap="round" stroke-linejoin="round" filter="url(#bgPencil)">
+        <!-- 太阳 -->
+        <g opacity=".34" stroke-width="3">
+          <circle cx="76" cy="82" r="25"/>
+          <path d="M76 36 q-4 -12 2 -22"/>
+          <path d="M122 50 q8 -10 18 -12"/>
+          <path d="M134 90 q12 -2 22 4"/>
+          <path d="M116 122 q9 8 12 18"/>
+          <path d="M70 136 q-5 11 -14 16"/>
+          <path d="M30 108 q-12 2 -20 -4"/>
+          <path d="M24 68 q-9 -7 -10 -17"/>
+          <path d="M46 46 q-3 -11 3 -20"/>
+        </g>
+
+        <!-- 云 -->
+        <g opacity=".3" stroke-width="3">
+          <path d="M1246 92 q-26 0 -28 -18 q-2 -18 18 -20 q8 -22 34 -14 q14 -12 32 0 q26 -2 26 20 q2 20 -24 22 z"/>
+          <path d="M1274 108 h44" stroke-dasharray="2 10"/>
+        </g>
+
+        <!-- 飞鸟 -->
+        <g opacity=".28" stroke-width="2.6">
+          <path d="M1096 152 q10 -12 20 0 q10 -12 20 0"/>
+          <path d="M1146 130 q7 -8 14 0 q7 -8 14 0"/>
+        </g>
+
+        <!-- 左侧叶枝 -->
+        <g opacity=".38" stroke-width="2.8">
+          <path d="M-10 300 C40 320 78 350 96 400"/>
+          <path d="M22 318 q-6 -26 14 -38 q8 22 -14 38z"/>
+          <path d="M46 336 q20 -18 40 -8 q-12 24 -40 8z"/>
+          <path d="M66 360 q-10 -24 8 -40 q14 22 -8 40z"/>
+          <path d="M84 384 q22 -12 38 2 q-16 20 -38 -2z"/>
+        </g>
+
+        <!-- 纸飞机 -->
+        <g opacity=".36" stroke-width="2.8">
+          <path d="M1378 250 l46 -26 l-18 52 l-10 -20 z"/>
+          <path d="M1396 256 l28 -32"/>
+          <path d="M1430 300 C1370 360 1390 420 1320 410 C1270 402 1280 360 1310 370" stroke-dasharray="2 11"/>
+        </g>
+
+        <!-- 星星与装饰线 -->
+        <g opacity=".36" stroke-width="2.6">
+          <path d="M210 46 l6 16 l16 6 l-16 6 l-6 16 l-6 -16 l-16 -6 l16 -6z"/>
+          <path d="M1010 44 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5z"/>
+          <path d="M1372 520 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 l14 -6z"/>
+          <path d="M36 640 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5z"/>
+          <path d="M556 866 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5z"/>
+          <path d="M944 34 q8 12 0 24 M956 40 q5 8 0 16"/>
+          <path d="M132 584 l7 18 M111 594 l18 -7 M125 580 l18 10"/>
+          <circle cx="1408" cy="430" r="5"/>
+          <circle cx="452" cy="34" r="4"/>
+          <circle cx="86" cy="724" r="5"/>
+          <circle cx="700" cy="880" r="4"/>
+          <circle cx="1310" cy="866" r="5"/>
+        </g>
+
+        <!-- 小房子与树 -->
+        <g opacity=".36" stroke-width="2.8">
+          <path d="M24 836 L74 796 L124 836"/>
+          <path d="M38 828 V882 H112 V828"/>
+          <path d="M64 882 V856 H84 V882"/>
+          <path d="M92 840 c-5 -6 -14 0 -9 8 l9 8 l9 -8 c5 -8 -4 -14 -9 -8z" stroke-width="2.2"/>
+          <path d="M134 882 q4 -24 0 -42 M134 856 q-14 -12 -20 -2 q10 8 20 2 M134 846 q12 -12 20 -4 q-8 10 -20 4"/>
+          <path d="M10 890 q40 -8 80 0 t80 0 t80 0" stroke-dasharray="1 12"/>
+        </g>
+
+        <!-- 盆栽 -->
+        <g opacity=".36" stroke-width="2.8">
+          <path d="M1372 812 h44 l-7 50 h-30 z"/>
+          <path d="M1394 812 q-2 -34 -24 -44 M1394 812 q2 -40 26 -52 M1394 812 q0 -28 4 -44"/>
+          <path d="M1370 768 q-18 -8 -18 -24 q18 2 18 24z"/>
+          <path d="M1420 760 q2 -18 20 -22 q0 18 -20 22z"/>
+          <path d="M1398 768 q-14 -6 -14 -20 q16 2 14 20z"/>
+        </g>
+
+        <!-- 底部波浪与草 -->
+        <g opacity=".3" stroke-width="2.8">
+          <path d="M280 906 q30 -14 60 0 t60 0 t60 0 t60 0"/>
+          <path d="M960 902 q26 -12 52 0 t52 0 t52 0"/>
+          <path d="M240 760 q10 -10 20 0 q10 -10 20 0 M228 774 q10 -10 20 0 q10 -10 20 0"/>
+        </g>
+
+        <!-- 加号与螺旋 -->
+        <g opacity=".3" stroke-width="2.8">
+          <path d="M606 42 h22 M617 31 v22"/>
+          <path d="M1340 704 h20 M1350 694 v20"/>
+          <path d="M300 432 q14 -14 26 0 q10 14 -4 22"/>
+          <path d="M70 228 h18 M79 219 v18"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <!-- ===== 顶部导航 ===== -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#" data-action="go-latest" aria-label="跃小灵每日资讯 · 返回最新一期">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48">
+            <rect x="7" y="12" width="34" height="26" rx="11" fill="#fffaf0" stroke="#24312c" stroke-width="3"/>
+            <rect x="13" y="18" width="22" height="14" rx="7" fill="#1f7f76"/>
+            <circle cx="20" cy="25" r="2.4" fill="#fffaf0"/>
+            <circle cx="28" cy="25" r="2.4" fill="#fffaf0"/>
+            <path d="M24 12 V7" fill="none" stroke="#24312c" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="24" cy="5.5" r="2.8" fill="#f0b23f" stroke="#24312c" stroke-width="2"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>跃小灵每日资讯</strong>
+          <em>银发科技观察 · 每天 5 分钟</em>
+        </span>
+      </a>
+
+      <nav class="topnav" aria-label="主导航">
+        <span class="update-pill"><i class="pulse-dot" aria-hidden="true"></i>每日 08:00 更新</span>
+        <button class="nav-btn theme-toggle" id="themeToggle" type="button" data-action="toggle-theme" aria-label="切换到科技风" title="切换到科技风">
+          <svg class="tt-icon tt-tech" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="2.6"/><rect x="10" y="10" width="4" height="4" rx="1"/><path d="M9.6 6.5V3.8M14.4 6.5V3.8M9.6 20.2v-2.7M14.4 20.2v-2.7M6.5 9.6H3.8M6.5 14.4H3.8M20.2 9.6h-2.7M20.2 14.4h-2.7"/></svg>
+          <svg class="tt-icon tt-hand" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20c3.4.3 6.4-.6 8.2-2.2"/><path d="M12.6 15.9 19 9.5a1.9 1.9 0 0 0 0-2.7l-1.8-1.8a1.9 1.9 0 0 0-2.7 0l-6.4 6.4"/><path d="M11.4 9.3 14.7 12.6"/><path d="M6.2 17.8c.9-2.6 2.7-4.6 5.2-5.6"/></svg>
+          <span class="theme-toggle-label" id="themeToggleLabel">科技风</span>
+        </button>
+        <a class="nav-btn nav-home" href="#" data-action="go-latest">今日资讯</a>
+        <button class="nav-btn nav-history" type="button" data-action="open-history" aria-haspopup="dialog" aria-controls="historyDrawer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5 V12 l3.2 2"/></svg>
+          阅读记录<span class="count-badge" id="navHistoryCount">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== 本期封面 ===== -->
+  <section class="hero" id="hero" aria-label="本期封面">
+    <div class="hero-paper">
+      <span class="tape tape-a" aria-hidden="true"></span>
+      <span class="tape tape-b" aria-hidden="true"></span>
+
+      <div class="hero-copy">
+        <p class="hero-kicker">
+          <span class="k-mark" aria-hidden="true"></span>DAILY BRIEFING · 银发科技观察
+          <span class="k-vol" id="heroVol">VOL.006</span>
+        </p>
+        <h1 class="hero-title">
+          <span class="hl">跃小灵</span><span class="title-rest">每日资讯</span>
+          <svg class="title-squiggle" viewBox="0 0 320 16" aria-hidden="true"><path d="M4 9 C50 2 80 14 124 8 C170 2 204 14 250 8 C278 4 300 8 316 6"/></svg>
+        </h1>
+        <p class="hero-tagline">每天 5 分钟，读懂跃小灵与它所在的银发科技赛道。</p>
+        <p class="hero-theme" id="heroTheme">本期主题：预售进行时</p>
+        <div class="hero-meta" id="heroMeta"></div>
+        <div class="hero-keywords" id="heroKeywords"></div>
+      </div>
+
+      <div class="hero-art">
+        <div class="hero-bubble"><span>替子女跃过距离，<br>陪伴父母。</span></div>
+        <svg class="mascot" viewBox="0 0 380 350" role="img" aria-label="手绘风格跃小灵机器人插画">
+          <path d="M62 244 C28 166 76 54 186 36 C296 18 352 112 338 202 C326 284 242 326 162 312 C110 302 78 280 62 244Z" fill="#ffe3bd"/>
+          <path d="M22 124 C56 40 252 8 344 92" fill="none" stroke="#24312c" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 12" opacity=".35"/>
+          <g fill="none" stroke="#24312c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M52 196 q10 -12 20 0 M46 210 q10 -12 20 0" opacity=".45"/>
+            <path d="M316 62 l5 13 l13 5 l-13 5 l-5 13 l-5 -13 l-13 -5 l13 -5z" fill="#fff6dc" opacity=".9"/>
+            <path d="M62 70 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z" fill="#fff6dc" opacity=".9"/>
+            <circle cx="336" cy="140" r="5" fill="#f0b23f"/>
+            <path d="M30 274 h18 M39 265 v18"/>
+          </g>
+          <ellipse cx="192" cy="318" rx="102" ry="15" fill="#24312c" opacity=".14"/>
+          <g stroke="#24312c" stroke-width="4.5" stroke-linejoin="round">
+            <circle cx="152" cy="292" r="25" fill="#fffaf0"/>
+            <circle cx="232" cy="292" r="25" fill="#fffaf0"/>
+            <circle cx="152" cy="292" r="8" fill="#f0b23f"/>
+            <circle cx="232" cy="292" r="8" fill="#f0b23f"/>
+          </g>
+          <circle cx="192" cy="300" r="10" fill="#f0b23f" stroke="#24312c" stroke-width="4"/>
+          <rect x="116" y="192" width="150" height="98" rx="38" fill="#fffaf0" stroke="#24312c" stroke-width="4.5"/>
+          <path d="M191 228 c-14 -18 -40 -1 -25 20 l25 24 l25 -24 c15 -21 -11 -38 -25 -20z" fill="#f26b4a" stroke="#24312c" stroke-width="3.6" stroke-linejoin="round"/>
+          <path d="M178 236 q-4 5 1 10" fill="none" stroke="#fffaf0" stroke-width="3.4" stroke-linecap="round" opacity=".85"/>
+          <circle cx="142" cy="264" r="5" fill="#1f8a7c"/>
+          <circle cx="162" cy="264" r="5" fill="#f0b23f"/>
+          <path d="M228 258 h16 M228 270 h10" fill="none" stroke="#24312c" stroke-width="3.4" stroke-linecap="round" opacity=".55"/>
+          <path d="M118 218 C92 224 78 244 74 264" fill="none" stroke="#24312c" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="72" cy="270" r="11" fill="#f0b23f" stroke="#24312c" stroke-width="4"/>
+          <path d="M264 218 C296 206 310 180 314 152" fill="none" stroke="#24312c" stroke-width="5" stroke-linecap="round"/>
+          <path d="M330 134 q10 10 6 24 M342 144 q5 7 3 16" fill="none" stroke="#24312c" stroke-width="3.2" stroke-linecap="round" opacity=".55"/>
+          <circle cx="316" cy="144" r="12" fill="#f0b23f" stroke="#24312c" stroke-width="4"/>
+          <rect x="84" y="116" width="18" height="34" rx="9" fill="#f0b23f" stroke="#24312c" stroke-width="4.5"/>
+          <rect x="280" y="116" width="18" height="34" rx="9" fill="#f0b23f" stroke="#24312c" stroke-width="4.5"/>
+          <rect x="98" y="72" width="186" height="124" rx="48" fill="#f26b4a" stroke="#24312c" stroke-width="4.5"/>
+          <path d="M126 90 q22 -12 46 -8" fill="none" stroke="#ffd9c9" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+          <rect x="120" y="92" width="142" height="84" rx="36" fill="#1f7f76" stroke="#24312c" stroke-width="4.2"/>
+          <circle cx="163" cy="128" r="10.5" fill="#fffaf0"/>
+          <circle cx="219" cy="128" r="10.5" fill="#fffaf0"/>
+          <circle cx="166" cy="131" r="4" fill="#1f7f76"/>
+          <circle cx="222" cy="131" r="4" fill="#1f7f76"/>
+          <ellipse cx="140" cy="146" rx="10" ry="6" fill="#ff9c80" opacity=".8"/>
+          <ellipse cx="242" cy="146" rx="10" ry="6" fill="#ff9c80" opacity=".8"/>
+          <path d="M176 146 q15 14 30 0" fill="none" stroke="#fffaf0" stroke-width="4.4" stroke-linecap="round"/>
+          <path d="M191 72 C188 52 196 42 206 34" fill="none" stroke="#24312c" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M214 20 c-7 -9 -20 0 -12 10 l12 12 l12 -12 c8 -10 -5 -19 -12 -10z" fill="#f0b23f" stroke="#24312c" stroke-width="3.6" stroke-linejoin="round"/>
+          <path d="M96 332 q24 -8 48 0 t48 0 t48 0 t48 0" fill="none" stroke="#24312c" stroke-width="3" stroke-linecap="round" opacity=".32"/>
+        </svg>
+        <span class="hero-note">本期 <b id="heroCount">7</b> 条<i>速览 ≤100 字</i></span>
+        <svg class="arrow-doodle" viewBox="0 0 96 70" aria-hidden="true">
+          <path d="M8 12 C40 8 68 24 76 52" fill="none" stroke="#24312c" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="2 10"/>
+          <path d="M62 44 L78 56 L82 36" fill="none" stroke="#24312c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="hero-strip">
+      <p class="strip-note"><span class="strip-tag">主编手记</span><em id="heroNote">今天的关键词是「落地」。</em></p>
+      <p class="strip-read">已读 <b id="heroRead">0/7</b><a href="#overview" data-action="focus-overview">右侧看内容速览 <span aria-hidden="true">→</span></a></p>
+    </div>
+  </section>
+
+  <!-- ===== 三栏主体：往期 / 资讯 / 内容速览 ===== -->
+  <div class="layout">
+    <aside class="rail" id="rail" aria-label="往期与栏目"></aside>
+    <main class="feed" id="feed" tabindex="-1"></main>
+
+    <aside class="overview" id="overview" aria-label="内容速览">
+      <div class="overview-paper">
+        <span class="tape tape-c" aria-hidden="true"></span>
+        <header class="ov-head">
+          <p class="ov-kicker">QUICK READ</p>
+          <h2>内容速览 <span class="ov-count" id="ovCount">7</span></h2>
+          <p class="ov-sub" id="ovSub">100 字内，抓住每条资讯的核心</p>
+          <button class="ov-close" type="button" data-action="close-overview" aria-label="关闭内容速览">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>
+          </button>
+        </header>
+        <div class="ov-list" id="ovList"></div>
+        <footer class="ov-foot">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 h13 M13 7 l5 5 -5 5"/></svg>点击速览，定位到对应资讯</span>
+          <span>更新于 08:00</span>
+        </footer>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ===== 页脚 ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><rect x="6" y="10" width="28" height="22" rx="9" fill="#fffaf0" stroke="#24312c" stroke-width="2.6"/><rect x="11" y="15" width="18" height="12" rx="6" fill="#1f7f76"/><circle cx="17" cy="21" r="2" fill="#fffaf0"/><circle cx="23" cy="21" r="2" fill="#fffaf0"/><path d="M20 10 V5" stroke="#24312c" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="4.5" r="2.4" fill="#f0b23f" stroke="#24312c" stroke-width="1.8"/></svg>
+        </span>
+        <div>
+          <strong>跃小灵每日资讯</strong>
+          <span>每天 5 分钟，读懂跃小灵与银发科技</span>
+        </div>
+      </div>
+      <p class="footer-tip">资讯内容据公开报道与官方资料整理，仅供学习与交流，版权归原作者及来源媒体所有。每日 08:00 更新。</p>
+      <p class="footer-small">阅读记录保存在当前浏览器本地，可在「阅读记录」中逐条删除或一键清空。</p>
+    </div>
+  </footer>
+
+  <!-- ===== 移动端：内容速览入口 ===== -->
+  <button class="fab-overview" id="fabOverview" type="button" data-action="open-overview" aria-controls="overview">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7 h14 M5 12 h14 M5 17 h9"/></svg>
+    内容速览<span class="fab-count" id="fabCount">7</span>
+  </button>
+  <div class="ov-backdrop" id="ovBackdrop" data-action="close-overview"></div>
+
+  <!-- ===== 阅读记录抽屉 ===== -->
+  <div class="drawer-backdrop" id="drawerBackdrop" data-action="close-history"></div>
+  <aside class="history-drawer" id="historyDrawer" role="dialog" aria-modal="true" aria-labelledby="historyTitle" aria-hidden="true">
+    <header class="hist-head">
+      <div>
+        <p class="hist-kicker">READING LOG</p>
+        <h2 id="historyTitle">阅读记录</h2>
+      </div>
+      <button class="icon-btn" type="button" data-action="close-history" aria-label="关闭阅读记录">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>
+      </button>
+    </header>
+    <div class="hist-tools">
+      <span id="historySummary">共 0 篇</span>
+      <button class="link-danger" id="clearHistoryBtn" type="button" data-action="clear-history">清空全部</button>
+    </div>
+    <div class="hist-list" id="historyList"></div>
+    <footer class="hist-foot">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="10.5" width="12" height="9" rx="2.5"/><path d="M8.5 10.5 V8 a3.5 3.5 0 0 1 7 0 v2.5"/></svg>
+      记录只保存在当前浏览器，删除后可立即撤销。
+    </footer>
+  </aside>
+
+  <!-- ===== 轻提示 ===== -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toastMsg"></span>
+    <button class="toast-action" id="toastAction" type="button" data-action="toast-action">撤销</button>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
